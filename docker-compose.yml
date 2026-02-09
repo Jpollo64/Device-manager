@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  device_manager:
+    build: .
+    volumes:
+      - ./data:/app/data
+    network_mode: "host"
+    restart: unless-stopped

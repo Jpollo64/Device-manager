@@ -1,0 +1,25 @@
+{
+  "queue_db": "data/queue.db",
+  "lims": {
+    "base_url": "http://127.0.0.1:8000",
+    "token": "SOME_SECRET"
+  },
+  "devices": [
+    {
+      "id": "SYSX1000_1",
+      "type": "serial",
+      "protocol": "ASTM",
+      "port": "/dev/ttyUSB0",
+      "baudrate": 9600,
+      "mapping_file": "mappings/sysmex.json"
+    },
+    {
+      "id": "COBAS_C311",
+      "type": "tcp",
+      "protocol": "ASTM",
+      "host": "127.0.0.1",
+      "port": 5001,
+      "mapping_file": "mappings/cobas.json"
+    }
+  ]
+}
